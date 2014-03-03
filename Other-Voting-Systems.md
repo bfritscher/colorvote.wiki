@@ -3,3 +3,4 @@
 * http://www.crowdsound.io/
 * http://www.meetingpulse.net/
 * http://strawpoll.me/
+* http://www.polleverywhere.com/
