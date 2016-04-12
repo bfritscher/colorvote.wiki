@@ -6,6 +6,7 @@
 * http://www.polleverywhere.com/
 * http://directpoll.com/
 * http://peardeck.com/
+* https://quizlet.com/features/live
 
 Other academic with answers
 
