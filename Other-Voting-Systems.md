@@ -15,6 +15,7 @@ Other academic with answers
 * https://votamatic.unige.ch/
 
 Not open
+* https://plickers.com/
 * http://www.unibe.ch/content/studium/werkzeuge_und_arbeitshilfen/einzelne_tools/dozierende/evaluieren/live_voten/index_ger.html
 * http://www.let.ethz.ch/itservices/dienstleistungen/eduapp_service
 * http://www.hes-so.ch/en/e-voting-5988.html
